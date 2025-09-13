@@ -1,0 +1,360 @@
+{
+	"id1": "from_suhaila",
+	"id2": "from_mouther",
+	"similarities": {
+		"AVG": 0.7077841333001741,
+		"MAX": 0.803954802259887
+	},
+	"matches": [{
+		"firstFile": "from_suhaila\\main.py",
+		"secondFile": "from_mouther\\main.py",
+		"startInFirst": {
+			"line": 2,
+			"column": 0,
+			"tokenListIndex": 1379
+		},
+		"endInFirst": {
+			"line": 217,
+			"column": 21,
+			"tokenListIndex": 1635
+		},
+		"startInSecond": {
+			"line": 2,
+			"column": 0,
+			"tokenListIndex": 1371
+		},
+		"endInSecond": {
+			"line": 217,
+			"column": 21,
+			"tokenListIndex": 1627
+		},
+		"tokens": 257
+	},
+	{
+		"firstFile": "from_suhaila\\connection_model.py",
+		"secondFile": "from_mouther\\connection_modul.py",
+		"startInFirst": {
+			"line": 1,
+			"column": 0,
+			"tokenListIndex": 116
+		},
+		"endInFirst": {
+			"line": 161,
+			"column": 6,
+			"tokenListIndex": 363
+		},
+		"startInSecond": {
+			"line": 1,
+			"column": 0,
+			"tokenListIndex": 735
+		},
+		"endInSecond": {
+			"line": 161,
+			"column": 6,
+			"tokenListIndex": 982
+		},
+		"tokens": 248
+	},
+	{
+		"firstFile": "from_suhaila\\minimum_time_tracking.py",
+		"secondFile": "from_mouther\\minimum_time_tracking.py",
+		"startInFirst": {
+			"line": 1,
+			"column": 0,
+			"tokenListIndex": 449
+		},
+		"endInFirst": {
+			"line": 230,
+			"column": 126,
+			"tokenListIndex": 676
+		},
+		"startInSecond": {
+			"line": 1,
+			"column": 0,
+			"tokenListIndex": 1768
+		},
+		"endInSecond": {
+			"line": 230,
+			"column": 126,
+			"tokenListIndex": 1995
+		},
+		"tokens": 228
+	},
+	{
+		"firstFile": "from_suhaila\\logging_implement.py",
+		"secondFile": "from_mouther\\logging_implemt.py",
+		"startInFirst": {
+			"line": 1,
+			"column": 0,
+			"tokenListIndex": 929
+		},
+		"endInFirst": {
+			"line": 151,
+			"column": 86,
+			"tokenListIndex": 1154
+		},
+		"startInSecond": {
+			"line": 1,
+			"column": 0,
+			"tokenListIndex": 508
+		},
+		"endInSecond": {
+			"line": 151,
+			"column": 86,
+			"tokenListIndex": 733
+		},
+		"tokens": 226
+	},
+	{
+		"firstFile": "from_suhaila\\contact_management.py",
+		"secondFile": "from_mouther\\contact_managment.py",
+		"startInFirst": {
+			"line": 4,
+			"column": 9,
+			"tokenListIndex": 694
+		},
+		"endInFirst": {
+			"line": 87,
+			"column": 14,
+			"tokenListIndex": 816
+		},
+		"startInSecond": {
+			"line": 10,
+			"column": 9,
+			"tokenListIndex": 2004
+		},
+		"endInSecond": {
+			"line": 104,
+			"column": 21,
+			"tokenListIndex": 2126
+		},
+		"tokens": 123
+	},
+	{
+		"firstFile": "from_suhaila\\student_grades.py",
+		"secondFile": "from_mouther\\analyze_grades.py",
+		"startInFirst": {
+			"line": 2,
+			"column": 11,
+			"tokenListIndex": 366
+		},
+		"endInFirst": {
+			"line": 73,
+			"column": 14,
+			"tokenListIndex": 443
+		},
+		"startInSecond": {
+			"line": 1,
+			"column": 7,
+			"tokenListIndex": 202
+		},
+		"endInSecond": {
+			"line": 73,
+			"column": 14,
+			"tokenListIndex": 279
+		},
+		"tokens": 78
+	},
+	{
+		"firstFile": "from_suhaila\\string_manipulation.py",
+		"secondFile": "from_mouther\\string_manipulation.py",
+		"startInFirst": {
+			"line": 1,
+			"column": 5,
+			"tokenListIndex": 1701
+		},
+		"endInFirst": {
+			"line": 82,
+			"column": 14,
+			"tokenListIndex": 1778
+		},
+		"startInSecond": {
+			"line": 1,
+			"column": 5,
+			"tokenListIndex": 404
+		},
+		"endInSecond": {
+			"line": 84,
+			"column": 14,
+			"tokenListIndex": 481
+		},
+		"tokens": 78
+	},
+	{
+		"firstFile": "from_suhaila\\random_qoute_generater.py",
+		"secondFile": "from_mouther\\api_quotes.py",
+		"startInFirst": {
+			"line": 1,
+			"column": 0,
+			"tokenListIndex": 1637
+		},
+		"endInFirst": {
+			"line": 43,
+			"column": 40,
+			"tokenListIndex": 1699
+		},
+		"startInSecond": {
+			"line": 1,
+			"column": 0,
+			"tokenListIndex": 1152
+		},
+		"endInSecond": {
+			"line": 53,
+			"column": 46,
+			"tokenListIndex": 1214
+		},
+		"tokens": 63
+	},
+	{
+		"firstFile": "from_suhaila\\safe_handler.py",
+		"secondFile": "from_mouther\\file_handeling.py",
+		"startInFirst": {
+			"line": 1,
+			"column": 0,
+			"tokenListIndex": 0
+		},
+		"endInFirst": {
+			"line": 22,
+			"column": 38,
+			"tokenListIndex": 34
+		},
+		"startInSecond": {
+			"line": 1,
+			"column": 0,
+			"tokenListIndex": 984
+		},
+		"endInSecond": {
+			"line": 27,
+			"column": 38,
+			"tokenListIndex": 1018
+		},
+		"tokens": 35
+	},
+	{
+		"firstFile": "from_suhaila\\googleapi_integration.py",
+		"secondFile": "from_mouther\\googlmap_int.py",
+		"startInFirst": {
+			"line": 69,
+			"column": 11,
+			"tokenListIndex": 882
+		},
+		"endInFirst": {
+			"line": 92,
+			"column": 10,
+			"tokenListIndex": 907
+		},
+		"startInSecond": {
+			"line": 71,
+			"column": 11,
+			"tokenListIndex": 1084
+		},
+		"endInSecond": {
+			"line": 99,
+			"column": 10,
+			"tokenListIndex": 1109
+		},
+		"tokens": 26
+	},
+	{
+		"firstFile": "from_suhaila\\googleapi_integration.py",
+		"secondFile": "from_mouther\\googlmap_int.py",
+		"startInFirst": {
+			"line": 17,
+			"column": 4,
+			"tokenListIndex": 834
+		},
+		"endInFirst": {
+			"line": 45,
+			"column": 29,
+			"tokenListIndex": 853
+		},
+		"startInSecond": {
+			"line": 15,
+			"column": 4,
+			"tokenListIndex": 1036
+		},
+		"endInSecond": {
+			"line": 45,
+			"column": 36,
+			"tokenListIndex": 1055
+		},
+		"tokens": 20
+	},
+	{
+		"firstFile": "from_suhaila\\email_api.py",
+		"secondFile": "from_mouther\\email_api.py",
+		"startInFirst": {
+			"line": 12,
+			"column": 11,
+			"tokenListIndex": 1178
+		},
+		"endInFirst": {
+			"line": 17,
+			"column": 46,
+			"tokenListIndex": 1194
+		},
+		"startInSecond": {
+			"line": 24,
+			"column": 12,
+			"tokenListIndex": 321
+		},
+		"endInSecond": {
+			"line": 30,
+			"column": 46,
+			"tokenListIndex": 337
+		},
+		"tokens": 17
+	},
+	{
+		"firstFile": "from_suhaila\\num_of_rows.py",
+		"secondFile": "from_mouther\\traingel_pattern.py",
+		"startInFirst": {
+			"line": 1,
+			"column": 12,
+			"tokenListIndex": 678
+		},
+		"endInFirst": {
+			"line": 8,
+			"column": 5,
+			"tokenListIndex": 689
+		},
+		"startInSecond": {
+			"line": 2,
+			"column": 12,
+			"tokenListIndex": 1139
+		},
+		"endInSecond": {
+			"line": 8,
+			"column": 12,
+			"tokenListIndex": 1150
+		},
+		"tokens": 12
+	},
+	{
+		"firstFile": "from_suhaila\\googleapi_integration.py",
+		"secondFile": "from_mouther\\googlmap_int.py",
+		"startInFirst": {
+			"line": 53,
+			"column": 29,
+			"tokenListIndex": 862
+		},
+		"endInFirst": {
+			"line": 58,
+			"column": 14,
+			"tokenListIndex": 873
+		},
+		"startInSecond": {
+			"line": 52,
+			"column": 48,
+			"tokenListIndex": 1064
+		},
+		"endInSecond": {
+			"line": 58,
+			"column": 14,
+			"tokenListIndex": 1075
+		},
+		"tokens": 12
+	}],
+	"first_similarity": 0.803954802259887,
+	"second_similarity": 0.6321634828964905
+}
